@@ -93,12 +93,13 @@ with col2:
             output_buffer
         )
 
-        os.makedirs("output", exist_ok=True)
+        output_dir = os.path.join("resources", "output")
+        os.makedirs(output_dir, exist_ok=True)
 
         pdf_bytes = output_buffer.getvalue()
 
         # ruta final en carpeta output
-        output_path = os.path.join("resources/output", filename)
+        output_path = os.path.join(output_dir, filename)
         with open(output_path, "wb") as f:
             f.write(pdf_bytes)
 

@@ -1,2 +1,17 @@
 report
+
+# Streamlit secrets (real values)
 .streamlit/secrets.toml
+.streamlit/secrets.local.toml
+
+# OS cruft
+.DS_Store
+**/.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated outputs
+resources/output/
+output/
